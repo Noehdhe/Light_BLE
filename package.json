@@ -80,7 +80,7 @@
     "dotenv": "^17.2.1",
     "express": "^5.1.0",
     "gray-matter": "^4.0.3",
-    "open": "^10.1.2",
+    "open": "^11.0.0",
     "ws": "^8.18.2"
   },
   "packageManager": "yarn@1.22.19",
